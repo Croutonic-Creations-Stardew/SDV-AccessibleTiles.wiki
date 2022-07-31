@@ -45,24 +45,3 @@ These are the placeholders you can use for these config options.
 | `{playerY}` | The Y coordinate of the player |
 | `{direction}` | The cardinal direction the object is from the player |
 | `{distance}` | The distance in tiles the player is from the object |
-
-## Default Config
-
-```
-{
-  "GridMovementActive": true,
-  "ToggleGridMovementKey": "I",
-  "GridMovementOverrideKey": "LeftControl",
-  "OTCycleUpCategory": "LeftControl + PageUp",
-  "OTCycleDownCategory": "LeftControl + PageDown",
-  "OTCycleUpObject": "PageUp",
-  "OTCycleDownObject": "PageDown",
-  "OTMoveToSelectedObject": "LeftControl + Home",
-  "OTReadSelectedObject": "Home",
-  "OTReadSelectedObjectTileLocation": "End",
-  "OTCancelAutoWalking": "Escape",
-  "OTSwitchSortingMode": "OemTilde",
-  "OTReadSelectedObjectText": "{object} is at {objectX},{objectY}, player at {playerX},{playerY}",
-  "OTReadSelectedObjectTileText": "{object} is at {objectX},{objectY}, player at {playerX},{playerY}"
-}
-```
