@@ -1,2 +1,1 @@
-# Accessible Tiles Wiki
-
+This is a breakdown of Accessible Tiles features.
