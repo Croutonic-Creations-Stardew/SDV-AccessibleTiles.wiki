@@ -70,7 +70,7 @@ Tracks any NPCs in the area. When Auto Walking to anything in this category, the
 
 ## Animals
 
-This category will show you animals with the following verbosity: "{name}, {is_hungry}{type}, {age}".
+This category will show you animals with the following verbosity: `{name}, {is_hungry}{type}, {age}`.
 
 For example, `Clark, Hungry Chicken, 5` or `Clark, Chicken, 5`.
 
