@@ -45,3 +45,34 @@ These are the placeholders you can use for these config options.
 | `{playerY}` | The Y coordinate of the player |
 | `{direction}` | The cardinal direction the object is from the player |
 | `{distance}` | The distance in tiles the player is from the object |
+
+# Special Categories
+
+Some categories have additional features associated with them.
+
+## Special Points
+
+There is a JSON file with manually mapped points in `assets/SpecialPoints.json`. If you find some things missing, please consider contributing more points to the project.
+
+## Entrances
+
+The entrances category contains any point in the map that will lead you to a different map.
+
+## Crops
+
+Tracks Harvestable, Unwatered, and Dead plants separately. This ensures you can reliably find any crops that need actions to be done to them.
+
+Also tracks Unfertilized Soil as long as nothing is planted on it.
+
+## Characters
+
+Tracks any NPCs in the area. When Auto Walking to anything in this category, the NPC will be frozen. They automatically unfreeze once you stop Auto Walking after 3 seconds.
+
+## Animals
+
+This category will show you animals with the following verbosity: "{name}, {is_hungry}{type}, {age}".
+
+For example, `Clark, Hungry Chicken, 5` or `Clark, Chicken, 5`.
+
+
+
