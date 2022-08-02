@@ -60,7 +60,7 @@ The entrances category contains any point in the map that will lead you to a dif
 
 ## Crops
 
-Tracks Harvestable, Unwatered, and Dead plants separately. This ensures you can reliably find any crops that need actions to be done to them.
+Tracks Harvestable, Unwatered, and Dead plants separately. It does not show anything that does not have a pending action. This ensures you can reliably find any crops that need actions to be done to them.
 
 Also tracks Unfertilized Soil as long as nothing is planted on it.
 
